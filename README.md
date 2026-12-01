@@ -1,5 +1,5 @@
 
-# ♛ N-Queen Genetic Algorithm in Python & C
+# N-Queen Genetic Algorithm in Python & C
 
 This project solves the classical **N-Queen Problem** using a **Genetic Algorithm (GA)** implemented in both **Python** and **C**.
 
@@ -7,7 +7,7 @@ The N-Queen problem requires placing N queens on an N×N chessboard so that no t
 
 ---
 
-## 🧠 Algorithm Overview
+## Algorithm Overview
 
 - **Languages**: Python 3, C (ANSI C standard)
 - **Method**: Genetic Algorithm
@@ -23,20 +23,20 @@ The N-Queen problem requires placing N queens on an N×N chessboard so that no t
 
 ---
 
-## 🧬 Genetic Operators
+## Genetic Operators
 
-### ✅ Crossover
+### Crossover
 
 - **Single-Point Crossover**: Preserves partial order and structure.
 - **PMX (Partially Mapped Crossover)**: Ensures valid permutations, ideal for N-Queen solutions.
 
-### ✅ Mutation
+###  Mutation
 
 - Swaps two randomly selected genes (columns) to introduce variation.
 
 ---
 
-## 📂 Project Structure
+## Project Structure
 
 - `n_queen_ga.py` → Python implementation of Genetic Algorithm
 - `n_queen_ga.c` → C implementation of Genetic Algorithm
